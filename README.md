@@ -175,6 +175,3 @@ The 20 tests cover:
 - Detailed explanation of why a condition was suggested
 - PDF report export
 
-## License
-
-This project is for educational use. You can add a license file (for example MIT) if you want others to reuse the code.
