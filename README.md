@@ -166,12 +166,9 @@ The 20 tests cover:
 
 - Only 8 conditions and a small symptom list
 - Percentages are symptom overlap, not probabilities
-- All symptoms count equally (no weights)
 
 ## Future Improvements
 
 - More conditions and symptoms
-- Symptom weights
-- Detailed explanation of why a condition was suggested
 - PDF report export
 
